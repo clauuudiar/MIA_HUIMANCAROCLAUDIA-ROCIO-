@@ -44,3 +44,29 @@ Repositorio académico de investigación. La reproducibilidad y los resultados e
 
 ## Uso académico
 Material desarrollado con fines de investigación y evaluación académica. No incorporar información judicial confidencial ni datos personales sin la autorización y protección correspondientes.
+
+Reutilización del modelo entrenado (OE2)
+
+El archivo resultados/OE2_RESULTADOS_COLAB.zip contiene los siguientes componentes del modelo:
+
+* clasificador_intenciones.joblib
+* banco_respuestas.json
+* configuracion_modelo.json
+
+Estos archivos permiten reutilizar el clasificador de intenciones del objetivo específico 2 en el cuaderno del objetivo específico 4.
+
+Ejecución del OE4 en Google Colab
+
+1. Abrir notebooks/OE4_Tiempo_Postest_FastAPI.ipynb en Google Colab.
+2. Descargar del repositorio los archivos data/dataset_judicial_2000.csv y resultados/OE2_RESULTADOS_COLAB.zip.
+3. Subir ambos archivos a la carpeta /content/ de Google Colab.
+4. Ejecutar las celdas de preparación de dependencias y carga de datos.
+5. Ejecutar la sección 3 para cargar el modelo previamente entrenado. Verificar que aparezca el mensaje Modelo disponible: Reutilizado de OE2_RESULTADOS_COLAB.zip.
+6. Ejecutar la sección 4 para preparar el repositorio SQLite y definir la API REST.
+7. Ejecutar la sección 5 una sola vez para iniciar FastAPI y comprobar la solicitud HTTP. Si el puerto 8765 ya está ocupado, comprobar si el servidor está activo antes de reiniciarlo.
+
+Verificación realizada: el servicio respondió con estado HTTP 200 tanto en la comprobación de salud como en una solicitud de consulta judicial.
+
+La sección 6 ejecuta las mediciones experimentales de 1000 consultas. No es necesario repetirla para comprobar únicamente el funcionamiento básico del servicio.
+
+Nota: la carga y la prueba funcional fueron verificadas en Google Colab. La reproducción integral de los resultados experimentales todavía requiere validación independiente.
