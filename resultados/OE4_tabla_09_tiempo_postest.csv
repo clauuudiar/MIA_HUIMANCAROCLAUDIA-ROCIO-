@@ -1,0 +1,9 @@
+﻿Indicador,PLN interno,FastAPI HTTP
+Consultas evaluadas,1000,1000
+Repeticiones por consulta,5,5
+Tiempo promedio (s),0.038195,0.041268
+Mediana (s),0.038306,0.041432
+Desviación estándar (s),0.004658,0.005019
+Percentil 95 (s),0.045867,0.049689
+Tiempo mínimo (s),0.026276,0.028842
+Tiempo máximo (s),0.056142,0.059206
